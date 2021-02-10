@@ -4,5 +4,5 @@
 Ennen asentamista pitää kytkeä Python-ohjelat pois pakettienhallintasovelluselta. Tämä tapahtuu Manage App Execution Aliases-sovelluksella. Sen voi käynnistää kirjoittamalla Työkalurivin hakukenttään sovelluksen nimen.
 
 ### Asentaminen
-https://github.com/JiiWeee/ohjelmointiTA/blob/main/Docs/pictures/2PythonAsennusValinnat.png
+![](https://github.com/JiiWeee/ohjelmointiTA/blob/main/Docs/pictures/2PythonAsennusValinnat.png)
 Asentaminen kannattaa tehdä Pythonin viralliselta sivustolta https://www.python.org käsin. Sivulta valitaan linkki Windows ja avautuvalta sivulta etsitään tuorein ns. stable release.
