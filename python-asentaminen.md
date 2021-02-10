@@ -10,3 +10,5 @@ Ennen asentamista pitää kytkeä Python-ohjelat pois pakettienhallintasovelluse
 Asentaminen kannattaa tehdä Pythonin viralliselta sivustolta https://www.python.org käsin. Sivulta valitaan linkki Windows ja avautuvalta sivulta etsitään tuorein ns. stable release.
 
 ![](https://github.com/JiiWeee/ohjelmointiTA/blob/main/Docs/pictures/2PythonAsennusValinnat.png)
+
+Lisätään Python-hakemisto polkumääritykseen (1) ja valitaan mukautettu asennus (2).
